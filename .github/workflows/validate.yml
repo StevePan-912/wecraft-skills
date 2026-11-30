@@ -19,5 +19,5 @@ jobs:
         with:
           node-version: 20
 
-      - name: Validate skill catalog
-        run: node scripts/validate-skills.mjs
+      - name: Validate skills and evaluation coverage
+        run: npm run check

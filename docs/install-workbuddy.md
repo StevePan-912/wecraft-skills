@@ -52,5 +52,5 @@ skills/
 
 1. 修改对应 `SKILL.md` 或连接器配置。
 2. 递增技能版本与 `catalog.json` 中的版本。
-3. 运行 `npm run validate`。
+3. 运行 `npm run check`。
 4. 重新打包并提交平台审核。

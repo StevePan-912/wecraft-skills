@@ -128,6 +128,86 @@ if (catalog) {
   }
 }
 
+const scenarios = await readJson("evals/skill-scenarios.json");
+if (scenarios) {
+  if (!Array.isArray(scenarios.skills)) {
+    errors.push("evals/skill-scenarios.json: skills must be an array");
+  } else {
+    const evaluatedNames = new Set();
+    const scenarioIds = new Set();
+
+    for (const entry of scenarios.skills) {
+      if (!entry || typeof entry.skill !== "string") {
+        errors.push("evals/skill-scenarios.json: every entry needs a skill name");
+        continue;
+      }
+      if (!skillNames.includes(entry.skill)) {
+        errors.push(
+          `evals/skill-scenarios.json: unknown skill "${entry.skill}"`,
+        );
+      }
+      if (evaluatedNames.has(entry.skill)) {
+        errors.push(
+          `evals/skill-scenarios.json: duplicate skill entry "${entry.skill}"`,
+        );
+      }
+      evaluatedNames.add(entry.skill);
+
+      if (!Array.isArray(entry.scenarios) || entry.scenarios.length < 2) {
+        errors.push(
+          `evals/skill-scenarios.json: skill "${entry.skill}" must have at least 2 scenarios`,
+        );
+        continue;
+      }
+
+      for (const scenario of entry.scenarios) {
+        if (!scenario || typeof scenario.id !== "string" || !scenario.id.trim()) {
+          errors.push(
+            `evals/skill-scenarios.json: skill "${entry.skill}" has a scenario without an id`,
+          );
+          continue;
+        }
+        if (scenarioIds.has(scenario.id)) {
+          errors.push(
+            `evals/skill-scenarios.json: duplicate scenario id "${scenario.id}"`,
+          );
+        }
+        scenarioIds.add(scenario.id);
+
+        if (typeof scenario.prompt !== "string" || !scenario.prompt.trim()) {
+          errors.push(
+            `evals/skill-scenarios.json: scenario "${scenario.id}" needs a prompt`,
+          );
+        }
+        if (
+          !Array.isArray(scenario.failureSignals) ||
+          scenario.failureSignals.length === 0
+        ) {
+          errors.push(
+            `evals/skill-scenarios.json: scenario "${scenario.id}" needs failureSignals`,
+          );
+        }
+        if (
+          !Array.isArray(scenario.passSignals) ||
+          scenario.passSignals.length === 0
+        ) {
+          errors.push(
+            `evals/skill-scenarios.json: scenario "${scenario.id}" needs passSignals`,
+          );
+        }
+      }
+    }
+
+    for (const name of skillNames) {
+      if (!evaluatedNames.has(name)) {
+        errors.push(
+          `evals/skill-scenarios.json: missing evaluation entry for "${name}"`,
+        );
+      }
+    }
+  }
+}
+
 for (const relativePath of [
   "connector/connector-meta.json",
   "connector/mcp.json",
@@ -139,6 +219,8 @@ for (const relativePath of [
 const publicTextFiles = [
   ...(await walk(skillsRoot)),
   ...(await walk(connectorRoot)),
+  ...(await walk(path.join(repoRoot, "evals"))),
+  ...(await walk(path.join(repoRoot, "docs"))),
   ...["README.md", "catalog.json"].map((file) => path.join(repoRoot, file)),
 ].filter((file) => /\.(md|json|svg|mjs|yml)$/i.test(file));
 
