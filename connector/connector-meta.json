@@ -1,0 +1,25 @@
+{
+  "name": "WeCraft Publisher",
+  "name_zh": "微刻 WeCraft · 公众号排版发布",
+  "name_en": "WeCraft Publisher",
+  "description": "Format, save, draft, and publish WeChat official-account articles after explicit confirmation.",
+  "description_zh": "把文章排版为公众号样式，保存到微刻、推送到公众号草稿箱，并在用户再次确认后正式发布；全程可查询异步状态。",
+  "description_en": "Format and save articles, push them to your official account draft box, and formally publish after explicit confirmation, with asynchronous status tracking.",
+  "source": "wecraft",
+  "type": "mcp",
+  "version": "0.1.2",
+  "auth_mode": "token",
+  "minWorkbuddyVersion": "4.24.0",
+  "examples_zh": [
+    "把这篇稿子排成公众号风格",
+    "帮我把这篇稿子保存并推到公众号草稿箱",
+    "确认后把这篇文章正式发布",
+    "看看我绑定了哪些公众号"
+  ],
+  "examples_en": [
+    "Format this draft in WeChat official-account style",
+    "Save this article and push it to my official account draft box",
+    "Publish this article after I confirm",
+    "Which official accounts have I bound?"
+  ]
+}

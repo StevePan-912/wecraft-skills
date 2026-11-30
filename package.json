@@ -1,0 +1,12 @@
+{
+  "name": "@wecraft/skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public WeCraft skills for WeChat official-account creators",
+  "scripts": {
+    "validate": "node scripts/validate-skills.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

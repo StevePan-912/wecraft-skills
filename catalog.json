@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "2026.11.30",
+  "product": {
+    "name": "WeCraft",
+    "nameZh": "微刻",
+    "website": "https://wecraft.zer-go.cn"
+  },
+  "skills": [
+    {
+      "name": "wecraft-title",
+      "displayName": "微刻公众号标题专家",
+      "displayNameEn": "WeChat Title Expert",
+      "description": "为公众号文章生成 3 个有传播力且合规的标题候选。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-title/SKILL.md"
+    },
+    {
+      "name": "wecraft-polish",
+      "displayName": "微刻公众号润色",
+      "displayNameEn": "WeChat Article Polisher",
+      "description": "把文章润色得更流畅、更适合公众号阅读，去掉 AI 味并保留原意。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-polish/SKILL.md"
+    },
+    {
+      "name": "wecraft-outline",
+      "displayName": "公众号大纲",
+      "displayNameEn": "WeChat Article Outliner",
+      "description": "根据选题生成 5 到 8 个要点的公众号文章大纲。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-outline/SKILL.md"
+    },
+    {
+      "name": "wecraft-summary",
+      "displayName": "微刻公众号摘要",
+      "displayNameEn": "WeChat Article Summary",
+      "description": "为公众号文章生成 120 字以内的摘要或分享导语。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-summary/SKILL.md"
+    },
+    {
+      "name": "wecraft-compliance",
+      "displayName": "微刻公众号合规体检",
+      "displayNameEn": "WeChat Compliance Check",
+      "description": "检查公众号文章中的敏感词与违规风险，输出可执行的修改建议。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-compliance/SKILL.md"
+    },
+    {
+      "name": "wecraft-draft",
+      "displayName": "公众号成稿",
+      "displayNameEn": "WeChat Draft Writer",
+      "description": "根据主题与重点信息，写一篇 800 到 1500 字、可直接排版的公众号文章初稿。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-draft/SKILL.md"
+    },
+    {
+      "name": "wecraft-score",
+      "displayName": "微刻选题评分",
+      "displayNameEn": "WeChat Topic Scorer",
+      "description": "从受众吸引力、传播潜力、内容可操作性三个维度给公众号选题打分。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-score/SKILL.md"
+    },
+    {
+      "name": "wecraft-layout",
+      "displayName": "微刻公众号排版",
+      "displayNameEn": "WeChat Layout Designer",
+      "description": "为公众号文章选择版式与配色，输出可直接排版的 Markdown 结构与参数建议。",
+      "type": "prompt",
+      "version": "0.1.0",
+      "path": "skills/wecraft-layout/SKILL.md"
+    },
+    {
+      "name": "wecraft-publish",
+      "displayName": "公众号全链路助手",
+      "displayNameEn": "WeChat Article Full-Chain Assistant",
+      "description": "用微刻完成公众号排版、保存、草稿箱推送、确认后正式发布与状态查询。",
+      "type": "connector",
+      "version": "0.1.2",
+      "path": "connector/skills/wecraft-publish/SKILL.md",
+      "connectorPath": "connector/connector-meta.json"
+    }
+  ]
+}

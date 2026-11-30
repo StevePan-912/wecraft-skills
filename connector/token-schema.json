@@ -1,0 +1,19 @@
+{
+  "title": "连接微刻 WeCraft",
+  "title_en": "Connect WeCraft",
+  "description": "填入微刻 WeCraft 的访问令牌，用于排版、保存文章、推送公众号草稿，并在你再次明确确认后正式发布。凭证仅保存在本机 ~/.workbuddy 目录，不会上传云端。",
+  "description_en": "Enter your WeCraft access token to format and save articles, push them to your official account draft box, and formally publish after a separate explicit confirmation. The credential is stored locally under ~/.workbuddy only and never uploaded.",
+  "docUrl": "https://wecraft.zer-go.cn/settings/api-tokens",
+  "docLabel": "如何获取访问令牌？",
+  "fields": [
+    {
+      "key": "WECRAFT_API_TOKEN",
+      "label": "微刻访问令牌",
+      "label_en": "WeCraft Access Token",
+      "type": "password",
+      "required": true,
+      "placeholder": "wecraft_pat_...",
+      "description": "在微刻「设置 → 开放平台」生成，仅完整展示一次。"
+    }
+  ]
+}

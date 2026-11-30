@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-label="微刻 WeCraft">
+  <path d="M32 18H77L96 37V102C96 102.552 95.552 103 95 103H36L31 88V19C31 18.448 31.448 18 32 18Z" fill="#202020"/>
+  <path d="M80 21L95 36H85C82.239 36 80 33.761 80 31V21Z" fill="#000000"/>
+  <path d="M78 19V31C78 35.418 81.582 39 86 39H95" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 50H96L77 103L54 79L41 103L25 50Z" fill="#000000"/>
+  <path d="M20 50L37 102L54 70L72 102L101 50" stroke="#FFFFFF" stroke-width="10" stroke-linecap="butt" stroke-linejoin="miter"/>
+</svg>

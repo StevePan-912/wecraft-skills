@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "wecraft": {
+      "type": "streamableHttp",
+      "url": "https://wecraft-api.zer-go.cn/mcp/v2",
+      "headers": {
+        "Authorization": "Bearer ${WECRAFT_API_TOKEN}"
+      },
+      "timeout": 30000
+    }
+  }
+}
