@@ -6,7 +6,7 @@
       "headers": {
         "Authorization": "Bearer ${WECRAFT_API_TOKEN}"
       },
-      "timeout": 30000
+      "timeout": 60000
     }
   }
 }

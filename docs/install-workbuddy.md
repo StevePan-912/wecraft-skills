@@ -37,8 +37,9 @@ skills/
 
 2. 在 WorkBuddy 开放平台创建连接器并上传 ZIP。
 3. 打开 `https://wecraft.zer-go.cn/settings/api-tokens`，在 WeCraft 生成个人访问令牌。
-4. 在 WorkBuddy 连接器管理中填入令牌。令牌应只保存在本机 WorkBuddy 配置目录。
-5. 确认连接器使用 `https://wecraft-api.zer-go.cn/mcp/v2`。
+4. 需要完整内容任务与发布能力时，勾选 `content:read`、`content:write`、`article:format`、`article:save`、`draft:write`、`publish:write`；默认的 `content:read` 只读令牌不能启动任务或执行写入。
+5. 在 WorkBuddy 连接器管理中填入令牌。令牌应只保存在本机 WorkBuddy 配置目录。
+6. 确认连接器使用 `https://wecraft-api.zer-go.cn/mcp/v2`；旧 `/mcp` 仅保留兼容能力，不包含最新工具集。
 
 ## 使用边界
 

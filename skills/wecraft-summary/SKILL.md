@@ -6,7 +6,7 @@ description: 为公众号文章生成 120 字以内的摘要或分享导语。�
 description_zh: 提炼文章核心观点，在保留事实边界的前提下输出可直接用于公众号摘要的 120 字文本。
 description_en: Write a 120-character WeChat summary that preserves the article's factual boundaries.
 category: writing
-version: 0.2.0
+version: 0.2.1
 author: WeCraft 微刻
 ---
 
@@ -41,7 +41,7 @@ author: WeCraft 微刻
 
 ## 单版本流程
 
-1. 找出中心结论，而不是文章开头第一句。
+1. 有调研或 Brief 时，先提取可支持结论、不可支持结论和仍待查证的问题；找出中心结论，而不是文章开头第一句。
 2. 找到与结论绑定的限制条件。
 3. 用一句话表达“结论 + 关键边界 + 读者价值”。
 4. 删除背景、重复修辞和不能改变理解的细节。
