@@ -15,14 +15,14 @@
     &nbsp;·&nbsp;
     <a href="./docs/install-workbuddy.md">安装与使用</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/StevePan-912/wecraft-skills/releases/tag/v0.2.0">v0.2.0 Release</a>
+    <a href="https://github.com/StevePan-912/wecraft-skills/releases/tag/v0.2.1">v0.2.1 Release</a>
     &nbsp;·&nbsp;
     <a href="./CHANGELOG.md">更新日志</a>
   </p>
 
   <p>
     <img alt="Skills 9" src="https://img.shields.io/badge/Skills-9-202020" />
-    <img alt="Version 0.2.0" src="https://img.shields.io/badge/Version-0.2.0-4D7C0F" />
+    <img alt="Version 0.2.1" src="https://img.shields.io/badge/Version-0.2.1-4D7C0F" />
     <img alt="Node.js 20+" src="https://img.shields.io/badge/Node.js-20%2B-339933" />
     <a href="https://github.com/StevePan-912/wecraft-skills/actions/workflows/validate.yml">
       <img alt="Validate skills" src="https://github.com/StevePan-912/wecraft-skills/actions/workflows/validate.yml/badge.svg" />
@@ -93,15 +93,15 @@ flowchart LR
 
 | Skill | 类型 | 适合解决 | 版本 |
 | --- | --- | --- | --- |
-| [`wecraft-title`](./skills/wecraft-title/SKILL.md) | 独立 Skill | 标题缺少信息点、夸大或不可追溯 | 0.2.0 |
+| [`wecraft-title`](./skills/wecraft-title/SKILL.md) | 独立 Skill | 标题缺少信息点、夸大或不可追溯 | 0.2.1 |
 | [`wecraft-score`](./skills/wecraft-score/SKILL.md) | 独立 Skill | 选题很热但证据不足，不知道是否值得写 | 0.2.0 |
-| [`wecraft-outline`](./skills/wecraft-outline/SKILL.md) | 独立 Skill | 大纲空泛、只有背景和意义、没有反例 | 0.2.0 |
-| [`wecraft-draft`](./skills/wecraft-draft/SKILL.md) | 独立 Skill | 成稿结构完整但容易补造事实 | 0.2.0 |
-| [`wecraft-polish`](./skills/wecraft-polish/SKILL.md) | 独立 Skill | 润色后改变确定性、删除限制或丢失作者声音 | 0.2.0 |
-| [`wecraft-summary`](./skills/wecraft-summary/SKILL.md) | 独立 Skill | 摘要为了转化删掉样本、阶段或外推边界 | 0.2.0 |
+| [`wecraft-outline`](./skills/wecraft-outline/SKILL.md) | 独立 Skill | 大纲空泛、只有背景和意义、没有反例 | 0.2.1 |
+| [`wecraft-draft`](./skills/wecraft-draft/SKILL.md) | 独立 Skill | 成稿结构完整但容易补造事实 | 0.2.1 |
+| [`wecraft-polish`](./skills/wecraft-polish/SKILL.md) | 独立 Skill | 润色后改变确定性、删除限制或丢失作者声音 | 0.2.1 |
+| [`wecraft-summary`](./skills/wecraft-summary/SKILL.md) | 独立 Skill | 摘要为了转化删掉样本、阶段或外推边界 | 0.2.1 |
 | [`wecraft-compliance`](./skills/wecraft-compliance/SKILL.md) | 独立 Skill | 关键词式误报、医疗暗示漏报、法律结论过度 | 0.2.0 |
-| [`wecraft-layout`](./skills/wecraft-layout/SKILL.md) | 独立 Skill | 排版装饰化、移动端难读、图表缺少来源 | 0.2.0 |
-| [`wecraft-publish`](./connector/skills/wecraft-publish/SKILL.md) | MCP 连接器 | 多账号误选、跳过预检、重复发布 | 0.2.0 |
+| [`wecraft-layout`](./skills/wecraft-layout/SKILL.md) | 独立 Skill | 排版装饰化、移动端难读、图表缺少来源 | 0.2.1 |
+| [`wecraft-publish`](./connector/skills/wecraft-publish/SKILL.md) | MCP 连接器 | 官方任务、微刻写稿、多账号、预检与重复发布 | 0.2.1 |
 
 机器可读清单见 [catalog.json](./catalog.json)。
 
@@ -668,7 +668,8 @@ npm run check
 
 ## 版本
 
-当前版本：`0.2.0`  
-清单版本：`2026.11.30.2`
+- 当前发布：`0.2.1`
+- 清单版本：`2026.12.23`
+- 版本分布：7 个 Skill 为 `0.2.1`，`wecraft-compliance` 与 `wecraft-score` 保持 `0.2.0`
 
-查看 [CHANGELOG.md](./CHANGELOG.md) 或 [v0.2.0 Release](https://github.com/StevePan-912/wecraft-skills/releases/tag/v0.2.0)。
+查看 [CHANGELOG.md](./CHANGELOG.md) 或 [v0.2.1 Release](https://github.com/StevePan-912/wecraft-skills/releases/tag/v0.2.1)。

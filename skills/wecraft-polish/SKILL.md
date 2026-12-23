@@ -6,7 +6,7 @@ description: 把文章润色得更流畅、更适合公众号阅读，去掉 AI 
 description_zh: 按微刻的公众号文风润色全文，保留事实、确定性、证据状态和作者声音。
 description_en: Polish articles into a natural WeChat style while preserving facts, uncertainty and author voice.
 category: writing
-version: 0.2.0
+version: 0.2.1
 author: WeCraft 微刻
 ---
 
@@ -63,6 +63,8 @@ author: WeCraft 微刻
 - 关键句可独立成行，但金句必须来自原文洞察。
 - 段落之间只补最小必要的过渡，不擅自扩写整段。
 
+通知、公告、启事、邀请函、新闻稿、会议纪要等固定文种不套公众号节奏，不新增钩子、悬念或营销式小标题；润色时保留原文的称谓（如需）、分条事项、结语和署名日期。
+
 ## 第四步：去模板化
 
 扫描并删除没有原文依据的模板表达，例如：
@@ -74,6 +76,8 @@ author: WeCraft 微刻
 - 为了“爆款口吻”新增的收入、逆袭、成功或市场结论。
 
 去 AI 味不是加口语梗，而是让句子更具体、更短、更像作者本人在说话。
+
+去 AI 味和删改只删空话与重复，不删除来源、样本、口径、限制条件、图片作者和图注；原文的不确定性、术语和证据状态必须原样保留。
 
 ## 第五步：差异审计
 
